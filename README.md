@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Surya Palanisamy 👋
 
-<!--
-**Surya241200/Surya241200** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java Full Stack Developer with 5 years of experience building web
+applications end to end — Spring Boot services on the back end, React
+on the front end.
 
-Here are some ideas to get you started:
+- 🔭 Currently working on full-stack business applications — quoting
+  workflows and shipment/ocean-freight tracking
+- 🛠️ Core stack: Java 21, Spring Boot, React, Microservices, Kafka
+- 📍 Based in Chennai, Tamil Nadu
+- 💬 Ask me about Spring Boot APIs, React front ends, and event-driven
+  services with Kafka
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+
+**Back end:** Java 21 · Spring Boot · Microservices · Kafka · REST APIs
+**Front end:** React · JavaScript · HTML · CSS
+**Ways of working:** Agile sprints · code reviews · API design
+
+## What I build
+
+- REST APIs and microservices with Spring Boot
+- React interfaces for data-heavy business workflows
+- Event-driven integrations using Kafka
